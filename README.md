@@ -7,7 +7,7 @@
 ## 🔗 Презентация и дизайн проекта
 
 * **Презентация:** [Посмотреть презентацию]()
-* **Figma:** [Посмотреть дизайн проекта]()
+* **Figma:** [Посмотреть дизайн проекта](https://www.figma.com/design/pDfHLdoJKb10MruFvgb4d1/converter?node-id=0-1&t=oYX45XmOmWnfVWSk-1)
 
 ---
 
