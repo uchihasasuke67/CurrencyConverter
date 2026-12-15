@@ -41,13 +41,13 @@
 1. **Склонируйте репозиторий:**
 
    ```bash
-   git clone https://github.com/ВАШ-АККАУНТ/currency-converter.git
+   git clone https://github.com/uchihasasuke67/CurrencyConverter
    ```
 
 2. **Перейдите в папку проекта:**
 
    ```bash
-   cd currency-converter
+   cd CurrencyConverter
    ```
 
 3. **Запустите приложение:**
