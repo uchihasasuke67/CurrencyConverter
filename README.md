@@ -6,7 +6,7 @@
 
 ## 🔗 Презентация и дизайн проекта
 
-* **Презентация:** [Посмотреть презентацию]()
+* **Презентация:** [Посмотреть презентацию](https://drive.google.com/file/d/1Wr5bIid4OZ3gedX1R13PHCH7sq7OxJIL/view?usp=sharing)
 * **Figma:** [Посмотреть дизайн проекта](https://www.figma.com/design/pDfHLdoJKb10MruFvgb4d1/converter?node-id=0-1&t=oYX45XmOmWnfVWSk-1)
 
 ---
